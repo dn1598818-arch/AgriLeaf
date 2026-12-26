@@ -1,0 +1,4 @@
+﻿image,mean,var,entropy,sharpness,diagnosis,roi_percent_of_image,x,y,G_before,G_after,best_edge,Cr_total,Dr_total
+leaf_01.jpg,119.58,4022.27,7.67,20.49,Bình thường,24.03,,,6.97,10.15,canny,1.97,0.492
+leaf_02.jpg,130.83,4066.07,7.44,25.69,Bình thường,10.27,,,7.89,11.64,canny,1.966,0.491
+leaf_03.jpg,127.78,1934.71,7.31,33.4,Bình thường,17.25,,,7.85,12.33,canny,1.762,0.433
