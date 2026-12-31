@@ -1,0 +1,8 @@
+﻿item,method,original_bytes,compressed_bytes,Cr,Dr,in_archive
+06_sharpened,huffman,65536,56919,1.151,0.131,True
+06_sharpened,lzw,65536,57822,1.133,0.118,False
+06_edges,rle,65536,16323,4.015,0.751,False
+06_edges,bitpack,65536,8192,8.0,0.875,True
+02_roi_mask,rle,65536,14553,4.503,0.778,False
+02_roi_mask,bitpack,65536,8192,8.0,0.875,True
+TOTAL,archive,196608,73381,2.679,0.627,True

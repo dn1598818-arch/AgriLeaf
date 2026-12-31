@@ -1,0 +1,12 @@
+{
+  "file": "data\\raw\\leaf_05.jpg",
+  "metrics": {
+    "mean": 221.05,
+    "var": 3630.18,
+    "entropy": 5.21,
+    "sharpness": 22.88
+  },
+  "diagnosis": [
+    "Quá sáng / Chói nắng"
+  ]
+}

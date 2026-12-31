@@ -1,6 +1,8 @@
 ﻿item,method,original_bytes,compressed_bytes,Cr,Dr,in_archive
-06_sharpened,huffman,65536,61252,1.07,0.065,True
-06_sharpened,lzw,65536,64154,1.022,0.021,False
-06_edges,rle,65536,12831,5.108,0.804,True
-02_roi_mask,rle,65536,37401,1.752,0.429,True
-TOTAL,archive,196608,111562,1.762,0.433,True
+06_sharpened,huffman,65536,62313,1.052,0.049,True
+06_sharpened,lzw,65536,70308,0.932,-0.073,False
+06_edges,rle,65536,21333,3.072,0.674,False
+06_edges,bitpack,65536,8192,8.0,0.875,True
+02_roi_mask,rle,65536,31737,2.065,0.516,False
+02_roi_mask,bitpack,65536,8192,8.0,0.875,True
+TOTAL,archive,196608,78775,2.496,0.599,True

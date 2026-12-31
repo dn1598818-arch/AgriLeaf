@@ -1,0 +1,14 @@
+{
+  "file": "data\\raw\\leaf_07.jpg",
+  "metrics": {
+    "mean": 29.38,
+    "var": 1403.58,
+    "entropy": 4.19,
+    "sharpness": 4.53
+  },
+  "diagnosis": [
+    "Quá tối",
+    "Ít chi tiết (Entropy thấp)",
+    "Bị mờ"
+  ]
+}

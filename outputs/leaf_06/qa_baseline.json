@@ -1,0 +1,12 @@
+{
+  "file": "data\\raw\\leaf_06.jpg",
+  "metrics": {
+    "mean": 109.2,
+    "var": 3088.46,
+    "entropy": 7.42,
+    "sharpness": 30.86
+  },
+  "diagnosis": [
+    "Bình thường"
+  ]
+}

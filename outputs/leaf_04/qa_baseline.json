@@ -1,0 +1,12 @@
+{
+  "file": "data\\raw\\leaf_04.jpg",
+  "metrics": {
+    "mean": 126.83,
+    "var": 1093.18,
+    "entropy": 6.64,
+    "sharpness": 4.86
+  },
+  "diagnosis": [
+    "Bị mờ"
+  ]
+}

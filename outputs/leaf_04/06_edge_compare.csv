@@ -1,0 +1,7 @@
+﻿operator,segments,noise_percent,continuity_percent
+roberts,201,13.47,72.14
+prewitt,165,10.44,74.89
+sobel,165,10.45,74.84
+kirsch,180,11.68,76.53
+laplace,692,35.63,43.79
+canny,78,0.02,67.98

@@ -1,6 +1,6 @@
 ﻿filter,salt_pepper,gaussian_noise
-none,18.1,22.24
-mean,20.96,21.68
-binomial,21.73,22.89
-gaussian,21.54,22.52
-median,22.06,21.47
+none,17.98,22.33
+mean,22.85,24.08
+binomial,23.27,25.07
+gaussian,23.23,24.8
+median,25.03,23.79
